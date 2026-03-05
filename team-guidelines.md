@@ -23,3 +23,7 @@ Our team uses descriptive branch names so developers can quickly understand the 
 ## Commit Message Best Practices
 
 Commit messages should clearly explain what changes were made and why the change was necessary. Messages should be written in the present tense and should be concise but descriptive, such as "Add user authentication feature" instead of vague messages like "updated code". Clear commit messages make it easier for developers to understand the project history and track when changes were introduced.
+
+## Pull Request Process
+
+All new features and fixes should be developed in a feature branch and submitted through a Pull Request before being merged into the main branch. The Pull Request should include a clear title and description explaining what changes were made and why they are needed. Team members review the changes, provide feedback if necessary, and approve the Pull Request before it is merged into the main branch.
