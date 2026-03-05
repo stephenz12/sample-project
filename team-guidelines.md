@@ -19,3 +19,7 @@ All new features or fixes should be developed in a feature branch and submitted 
 ## Branch Naming Conventions
 
 Our team uses descriptive branch names so developers can quickly understand the purpose of each branch. Feature development branches should follow the format `feature/description`, such as `feature/add-profile-page`. Bug fixes should use `bugfix/description`, which helps keep the repository organized and easier to navigate.
+
+## Commit Message Best Practices
+
+Commit messages should clearly explain what changes were made and why the change was necessary. Messages should be written in the present tense and should be concise but descriptive, such as "Add user authentication feature" instead of vague messages like "updated code". Clear commit messages make it easier for developers to understand the project history and track when changes were introduced.
