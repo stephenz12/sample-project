@@ -15,3 +15,7 @@ Commit messages should clearly describe what changes were made and why they were
 ## Pull Request Process
 
 All new features or fixes should be developed in a feature branch and submitted through a Pull Request before being merged into the main branch. The Pull Request should include a clear title and description explaining what was changed and why. Team members review the changes, provide feedback if needed, and approve the PR before it is merged to maintain code quality and collaboration standards.
+
+## Branch Naming Conventions
+
+Our team uses descriptive branch names so developers can quickly understand the purpose of each branch. Feature development branches should follow the format `feature/description`, such as `feature/add-profile-page`. Bug fixes should use `bugfix/description`, which helps keep the repository organized and easier to navigate.
